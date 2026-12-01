@@ -2,6 +2,8 @@
  "date": "2026-12-01",
  "name": "SK하이닉스",
  "code": "000660",
- "guess": false,
- "open": "intoss://stock-sim"
+ "guess": true,
+ "open": "intoss://stock-sim",
+ "up": "intoss://stock-sim?guess=000660:up",
+ "down": "intoss://stock-sim?guess=000660:down"
 }
