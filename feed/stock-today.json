@@ -1,9 +1,9 @@
 {
- "date": "2026-12-03",
- "name": "삼성전기",
- "code": "009150",
+ "date": "2026-12-04",
+ "name": "SK스퀘어",
+ "code": "402340",
  "guess": true,
  "open": "intoss://stock-sim",
- "up": "intoss://stock-sim?guess=009150:up",
- "down": "intoss://stock-sim?guess=009150:down"
+ "up": "intoss://stock-sim?guess=402340:up",
+ "down": "intoss://stock-sim?guess=402340:down"
 }
