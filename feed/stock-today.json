@@ -1,11 +1,11 @@
 {
- "date": "2026-12-11",
- "name": "SK스퀘어",
- "code": "402340",
+ "date": "2026-12-12",
+ "name": "SK하이닉스",
+ "code": "000660",
  "guess": true,
  "open": "intoss://stock-sim",
  "ask": "월요일에 오를까요?",
  "after": "누르면 주식 연습해요에 내 답이 저장되고, 월요일 장이 끝나면 맞았는지 확인할 수 있어요.",
- "up": "intoss://stock-sim?guess=402340:up",
- "down": "intoss://stock-sim?guess=402340:down"
+ "up": "intoss://stock-sim?guess=000660:up",
+ "down": "intoss://stock-sim?guess=000660:down"
 }
